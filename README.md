@@ -5,7 +5,7 @@ A comprehensive Neovim plugin for C development. Compile, debug, profile, analyz
 ## Install with silzy.nvim
 
 ```lua
-use { "SilpofGames/c-dev.nvim",
+use { "SilpofGames/c-dev",
   config = function()
     require("c-dev").setup({
       compiler      = "gcc",
